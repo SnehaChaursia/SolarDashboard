@@ -2,6 +2,13 @@
 
 A beginner-friendly full-stack project that simulates an IoT solar robot and uses AI anomaly detection.
 
+## ScreenShots
+<img width="1911" height="1002" alt="Screenshot from 2026-04-07 08-40-48" src="https://github.com/user-attachments/assets/3bb679ef-7780-43cf-9205-494019681fb1" />
+<img width="1167" height="452" alt="Screenshot from 2026-04-07 08-41-01" src="https://github.com/user-attachments/assets/96d4e4ed-a416-4ed7-9c21-6578ff81a400" />
+
+
+
+
 ## Tech Stack
 
 - Frontend: React
