@@ -1,0 +1,61 @@
+# ----------------------------
+# Node.js
+# ----------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ----------------------------
+# Python
+# ----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.joblib
+
+# ----------------------------
+# Environment variables
+# ----------------------------
+.env
+.env.local
+.env.*
+
+# ----------------------------
+# Build folders
+# ----------------------------
+build/
+dist/
+.next/
+out/
+
+# ----------------------------
+# Logs
+# ----------------------------
+logs
+*.log
+
+# ----------------------------
+# OS files
+# ----------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# IDE / Editor
+# ----------------------------
+.vscode/
+.idea/
+
+# ----------------------------
+# ML / Data files (optional)
+# ----------------------------
+*.csv
+*.json
+.venv/
+ml-model/.venv/
+ml-model/.venv/lib
+train_data.json

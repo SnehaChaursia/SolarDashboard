@@ -1,0 +1,191 @@
+.dashboard {
+  width: min(960px, 92%);
+  margin: 2rem auto;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 0.35rem;
+  color: #193549;
+}
+
+.sub-text {
+  margin-top: 0;
+  color: #537189;
+}
+
+.status-text,
+.error-text {
+  margin-top: 1rem;
+}
+
+.error-text {
+  color: #c62828;
+  font-weight: 600;
+}
+
+.card-grid {
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.metric-card {
+  background: #ffffff;
+  border: 1px solid #dbe7f0;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(25, 53, 73, 0.08);
+}
+
+.metric-card h2 {
+  margin: 0;
+  font-size: 1rem;
+  color: #3f596d;
+}
+
+.metric-card p {
+  margin: 0.8rem 0 0;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #193549;
+}
+
+.prediction-box {
+  margin-top: 1.5rem;
+  background: #f6fbff;
+  border: 1px solid #cbe4f7;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.prediction-box h2 {
+  margin-top: 0;
+  color: #1f435c;
+}
+
+.prediction-table-wrapper {
+  overflow-x: auto;
+}
+
+.prediction-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.5rem;
+}
+
+.prediction-table th,
+.prediction-table td {
+  border-bottom: 1px solid #dbe7f0;
+  padding: 0.6rem;
+  text-align: left;
+  color: #2e4d64;
+}
+
+.prediction-table th {
+  background: #eef6fd;
+}
+
+.normal-text {
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.anomaly-alert {
+  color: #d32f2f;
+  font-weight: 700;
+}
+
+.refresh-button {
+  margin-top: 1.2rem;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #1f7ae0;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.refresh-button:hover {
+  background: #1665bc;
+}
+
+.training-panel {
+  margin-top: 1.5rem;
+  background: #ffffff;
+  border: 1px solid #dbe7f0;
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(25, 53, 73, 0.08);
+}
+
+.training-panel h2 {
+  margin: 0;
+  color: #1f435c;
+}
+
+.panel-sub-text {
+  margin-top: 0.4rem;
+  color: #537189;
+}
+
+.train-form {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.8rem;
+  align-items: end;
+}
+
+.train-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  color: #3f596d;
+}
+
+.train-form input {
+  border: 1px solid #c8d9e8;
+  border-radius: 8px;
+  padding: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.add-button {
+  border: none;
+  border-radius: 8px;
+  background: #2e7d32;
+  color: white;
+  font-weight: 600;
+  padding: 0.62rem;
+  cursor: pointer;
+}
+
+.add-button:hover {
+  background: #246628;
+}
+
+.sample-list {
+  margin-top: 1rem;
+  border-top: 1px solid #ebf1f6;
+  padding-top: 0.8rem;
+}
+
+.sample-list h3 {
+  margin: 0 0 0.4rem;
+  color: #2e4d64;
+}
+
+.sample-list ul {
+  margin: 0;
+  padding-left: 1rem;
+}
+
+.sample-list li {
+  margin-bottom: 0.25rem;
+  color: #3f596d;
+}
